@@ -1,0 +1,447 @@
+﻿DIAMOND SPORTS TRAINING CENTER | BUSINESS PLAN
+
+
+PRELIMINARY LENDER BUSINESS PLAN
+Diamond Sports
+Training Center
+Indoor batting, turf training, and 24/7 member access
+Proposed location
+	401 Memorial Freeway, Suite 351, Nederland, Texas
+	Proposed opening
+	January 2027
+	Ownership
+	Four-member Texas LLC (working structure)
+	Funding status
+	$50,000-$70,000 bank/SBA request under evaluation
+	
+
+Prepared as a planning draft. Final lender submission will incorporate executed lease terms, vendor quotes, ownership resumes, and final financing structure.
+________________
+
+
+Executive Summary
+Diamond Sports Training Center (working name) will operate a technology-enabled indoor sports training facility in Nederland, Texas. The proposed 3,600-square-foot facility will combine three modular batting cages, automated pitching, turf-based sprint and athletic training, one initial HitTrax system, team rentals, independent-instructor rentals, vending, and merchandise. The facility is designed around staffed peak hours and controlled, reservation-based 24/7 access for members.
+The business addresses a practical local constraint: indoor cages in the broader Mid-County and Beaumont market have limited inventory and desirable appointment times can be difficult to secure. Diamond will differentiate through location, three retractable cages, multi-use turf, self-service technology, and access outside conventional afternoon and evening hours.
+Funding position. The owners currently expect to contribute $10,000-$20,000. A $50,000-$70,000 bank or SBA-backed loan is the working request, not a fixed amount. The current preliminary budget indicates that separate equipment financing may be necessary unless used equipment and vendor quotes reduce opening costs materially.
+	
+
+Business snapshot
+	Current planning assumption
+	Facility
+	3,600 SF former fitness space; HVAC, 2 restrooms, 2 offices, check-in area
+	Core capacity
+	Three modular cages, approximately 13 ft x 45 ft
+	Operating model
+	Staffed approximately 2-10 p.m.; members may reserve 24/7
+	Founding offer
+	First 100 individual members at $100/month
+	Owner equity
+	$10,000-$20,000 total; four owners at $2,500-$5,000 each
+	Opening target
+	January 2027
+	
+
+Business Objectives
+* Open a fully functioning three-cage facility with HitTrax-equipped cage and self-service pitching capability.
+* Build toward 100 founding individual members while protecting adequate capacity for teams, instructors, and nonmembers.
+* Reach operating break-even during the first year and retain earnings rather than pay owner salaries or early distributions.
+* Build a minimum $50,000 business reserve and generate an additional $50,000-$100,000 in retained profit before considering owner distributions.
+* Use modular turf and netting to expand beyond batting into sprint work, agility training, team conditioning, and future programming.
+Company and Ownership
+The company is expected to be formed as a Texas limited liability company owned equally by four members. Each member is expected to contribute $2,500-$5,000 at formation, producing $10,000-$20,000 in initial owner capital. An S corporation tax election may be evaluated with a qualified tax professional after formation; it is not necessary to change the underlying LLC legal structure solely to consider S corporation taxation.
+No owner salary is planned during the initial operating period. The owners intend to retain cash for operations, reserve growth, and accelerated debt repayment. Ownership roles will be assigned by function, with one member overseeing day-to-day operations and other members supporting marketing, technology, administration, and future expansion.
+Functional role
+	Relevant qualifications and responsibility
+	Managing owner
+	Day-to-day oversight; baseball/softball family experience; facility and staff coordination
+	Business/strategy owner
+	Sport management degree; business and communication background; experience operating businesses
+	Marketing owner
+	Local promotion, partnerships, member acquisition, and outside specialist coordination
+	Technology owner
+	UX and SaaS background; published PWAs and mobile apps; booking and access experience
+	Ownership group
+	Coaching, athletic training, sports participation, and community relationships
+	
+
+________________
+
+
+Facility and Location
+The proposed property is Suite 351 at 401 Memorial Freeway in Nederland. The current marketing package describes approximately 3,600 square feet with highway frontage, an open floor plan, three entry doors, three rear exit doors, two private offices, two restrooms, heating and cooling, and ample parking. The suite previously operated as a gym, reducing the amount of conventional tenant buildout required compared with a first-generation shell.
+The property package advertises base rent of $13 per square foot per year plus current NNN charges of $4.61 per square foot per year. At 3,600 square feet, that equals approximately $5,283 per month before utilities and tenant-controlled expenses. The broker separately quoted approximately $5,256 per month; the executed lease must control the final projection.
+Preliminary Space Program
+Area
+	Planned use
+	Training floor
+	Three approximately 13 ft x 45 ft modular/retractable cages on continuous turf
+	Flexible turf
+	Sprint, agility, warm-up, defensive work, and team training when nets are retracted
+	Front customer zone
+	Check-in, waiting, vending, merchandise, waiver and access support
+	Rear support area
+	Existing office, storage, and two existing restrooms
+	Technology
+	Access control, cameras, booking, network, pitching-machine controls, and initial HitTrax
+	
+
+Products and Pricing
+Diamond will launch with a deliberately focused offering. Camps, parties, tournaments, and company-operated clinics are excluded from the base financial projection. They represent possible future upside after core demand is proven.
+Offering
+	Preliminary price
+	Notes
+	30-minute cage/turf rental
+	$25
+	Nonmember public rate
+	60-minute cage/turf rental
+	$40-$45
+	Working range; final price to be tested
+	Founding individual membership
+	$100/month
+	Limited to first 100 members
+	Included member time
+	Four 30-minute credits
+	May be combined; no family sharing in base plan
+	Additional member rental
+	50% off public rate
+	Founding benefit; economics should be reviewed annually
+	HitTrax
+	$10/session placeholder
+	Fixed upgrade; vendor and market validation required
+	Two-cage team rental
+	$75-$85/hour
+	Preliminary range
+	Three-cage facility rental
+	$110-$130/hour
+	Preliminary range
+	Independent instruction
+	Standard reserved-space rate
+	Instructor charges client separately
+	
+
+Membership Economics
+A founding member pays $100 for four 30-minute credits, equal to two reserved hours per month. If all credits are used, the effective revenue is $50 per occupied cage-hour before any additional discounted bookings. At 100 members, included credits represent up to 200 cage-hours monthly. Across three cages, that is an average of about 2.2 cage-hours per day and is manageable, although demand will concentrate after school and on weekends.
+Members may reserve approximately 14 days in advance and receive 24/7 access for booked sessions. Nonmembers may reserve or walk in during staffed hours. A family plan is intentionally excluded from the first projection until usage and common market pricing are studied.
+________________
+
+
+Market Analysis
+Diamond's core market is Mid-County and the surrounding Southeast Texas communities, including Nederland, Port Neches, Groves, Port Arthur, and Beaumont. The location provides highway visibility and sits within a youth- and family-oriented trade area. The property marketing package reports a 2025 population of 7,401 and median household income of $84,248 within one mile. U.S. Census Bureau QuickFacts reports a 2025 population estimate of 18,108 for Nederland and a 2020-2024 median household income of $77,570.
+The owners report that several area indoor training facilities regularly sell out desirable periods. This observation must be strengthened before lender submission through competitor booking screenshots, customer interviews, letters of interest, or team/instructor discussions.
+Competitive Benchmark
+Facility/benchmark
+	Observed offer
+	Implication for Diamond
+	Prime Baseball Training, Beaumont
+	$25/30 min no machine; $40/hour no machine; $35/30 min or $55/hour with machine and HitTrax
+	Supports Diamond's initial public pricing range
+	HIT Indoor, Houston benchmark
+	$30/30 min; $60/hour; multi-sport turf rentals $90-$125/hour
+	Shows value of flexible turf and team-space pricing
+	Diamond proposed
+	$25/30 min; $40-$45/hour; paid HitTrax upgrade; memberships
+	Competes on access, location, modularity, and predictable membership
+	
+
+Competitive Advantages
+* Members-only 24/7 reservation access rather than conventional limited operating hours.
+* Three modular cages that can be reconfigured into broader turf-training space.
+* Central Mid-County location closer to many Nederland, Port Neches, Groves, and Port Arthur customers than Beaumont alternatives.
+* Automated pitching and one initial HitTrax system without requiring every customer to pay a premium technology-inclusive rate.
+* Owners with complementary sports, business, marketing, and technology backgrounds.
+Target Customers
+* Youth recreational and travel baseball and softball players.
+* High-school athletes and teams.
+* Independent baseball and softball instructors.
+* Teams seeking indoor practice during heat, rain, or limited-field periods.
+* Athletes seeking sprint, agility, and general turf-training space.
+Marketing and Sales Plan
+The launch strategy will prioritize recurring members and repeat organizational customers rather than relying on one-time traffic. A $2,500 opening-marketing budget is included in the preliminary use of funds.
+* Founding 100 campaign offering the initial $100 individual membership and 14-day reservation access.
+* Direct outreach to travel teams, school coaches, independent instructors, and youth organizations.
+* Local social media content featuring facility progress, machine demonstrations, HitTrax results, and athlete training.
+* Referral incentives and member guest offers that preserve pricing discipline.
+* Search-friendly website/PWA with live reservations, waivers, access instructions, and clear facility rules.
+* Opening-week demonstrations and controlled trial sessions rather than broad, unrestricted free use.
+________________
+
+
+Operations Plan
+Hours and Access
+The facility will operate with one employee on site approximately 2-10 p.m. daily, subject to demand. Members may reserve outside staffed hours and receive a time-limited code or Bluetooth credential. Walk-ins are welcome only during staffed hours. All use requires a reservation record and completed waiver.
+Staffing
+Two or three part-time employees are expected to divide approximately 56 staffed hours per week. The working wage is $15 per hour. The base wage budget is approximately $3,640 per month before payroll taxes, workers' compensation, and other employer costs. The financial model uses a 10% payroll burden, producing approximately $4,004 per month.
+Safety and After-Hours Controls 
+* Unique, time-limited credential linked to a paid reservation and signed waiver.
+* Camera coverage at entrances, customer areas, and cages, with no cameras in private areas.
+* Adult supervision for participants under age 14.
+* Posted occupancy, machine, emergency, and prohibited-use rules.
+* Remote equipment shutoff and an owner on-call process led by the day-to-day operations owner.
+* Access logs, incident documentation, routine netting inspections, and scheduled equipment maintenance.
+* Insurance confirmation specifically covering unattended/member access and automated pitching use.
+Opening Milestones
+Timing
+	Milestone
+	August-September 2026
+	Form ownership group; choose LLC name; confirm lease economics; request vendor quotes
+	September-October 2026
+	Submit financing package; negotiate lease; confirm zoning, occupancy, insurance, and equipment
+	October-November 2026
+	Order turf, cages, machines, access control, and HitTrax; build booking and waiver flow
+	December 2026
+	Install and test; hire/train staff; pre-sell founding memberships; conduct safety walkthrough
+	January 2027
+	Controlled soft opening followed by public launch
+	
+
+Startup Budget and Funding Request
+The startup budget below is a planning estimate, not a vendor-quoted construction budget. It intentionally assumes that the existing restrooms, offices, HVAC, and core electrical systems are usable. Equipment configuration is the largest uncertainty. Premium automated pitching machines alone can cost approximately $14,000 each, while commercial hopper-fed machines may be available near $5,000 before feeders, conversion parts, controls, shipping, and installation.
+
+
+Use of funds
+	Planning amount
+	Link
+	Comments
+	Lease deposit, first month, and setup period
+	$10,600
+	
+
+	
+
+	Three complete batting cage/turf packages: 
+15x40 Roll of Turf, 40x12x12 net with door, L Screen
+	$9,000 ($3K/each)
+	Purchase
+	Including shipping + taxes
+	HitTrax w/Kiosk
+	$12,000
+	Purchase
+	
+
+	Automated Pitching Machine
+	
+
+	
+
+	
+
+	Access control, cameras, alarm, network
+	TBS
+	
+
+	
+
+	Furniture, vending, merchandise fixtures, signage
+	TBD
+	
+
+	
+
+	Balls, tees, screens, maintenance and training equipment
+	TBD
+	
+
+	
+
+	Permits, insurance deposits, legal/accounting
+	TBD
+	
+
+	
+
+	Opening marketing
+	$2,500
+	
+
+	
+
+	Startup contingency
+	$8,000
+	
+
+	
+
+	Opening working-capital reserve
+	TBD
+	
+
+	
+
+	Total preliminary project
+	$90,242
+	
+
+	
+
+	
+
+Critical financing conclusion. The current $50,000–$70,000 bank-loan concept significantly reduces the funding gap for this preliminary $90,242 project, ranging from $0 to $30,242 depending on the loan and equity amounts. The project is more attainable with owner equity range of $10,000–$20,000 and the working bank loan request. This conclusion should be revised only after written vendor quotes are received.
+	
+
+Illustrative Sources of Funds
+Source
+	Amount
+	Status
+	Four-owner equity
+	$10,000–$20,000
+	Planned
+	Bank or SBA-backed term loan
+	$70,000
+	Working upper estimate
+	Equipment financing / cost reduction required
+	$44,600
+	Unresolved
+	Total
+	$134,600
+	Balances preliminary uses
+	
+
+Financial Plan
+Monthly Operating Cost Assumptions
+Monthly expense
+	Planning amount
+	Base rent and NNN
+	$5,283
+	Staff wages
+	$3,640
+	Payroll burden
+	$364
+	Utilities
+	$1,200
+	Insurance
+	$600
+	Booking, access, cameras, software
+	$450
+	Internet
+	$150
+	Maintenance, balls, and cleaning supplies
+	$650
+	Ongoing marketing
+	$500
+	Accounting and administration
+	$400
+	Illustrative $70,000 term-loan payment
+	$1,004
+	Illustrative equipment-financing payment
+	$970
+	Total fixed monthly requirement
+	$15,211
+	
+
+Card processing and merchandise/vending cost of goods are modeled separately as variable expenses. Debt payments are illustrative only: the term-loan example assumes $70,000 over ten years at 12%, and equipment financing assumes approximately $44,600 over five years at 11%.
+Break-Even
+At approximately $15,211 in fixed monthly obligations and a blended contribution margin near 96% before retail cost of goods, the preliminary monthly cash break-even is approximately $15,850 in revenue. At 100 founding members, membership revenue contributes $10,000 per month, leaving approximately $5,850 to be generated through nonmember rentals, member add-on sessions, team rentals, instructor rentals, HitTrax upgrades, and retail gross profit.
+At a $40 blended rental-equivalent rate, the remaining $5,850 represents about 146 paid rental-equivalent hours per month, or approximately 1.6 additional booked hours per cage per day. This is in addition to member credit usage and assumes the preliminary debt structure shown above.
+Three-Year Base-Case Projection
+Projection
+	Year 1
+	Year 2
+	Year 3
+	Revenue
+	$205,000
+	$260,000
+	$310,000
+	Variable costs
+	$(10,000)
+	$(14,000)
+	$(18,000)
+	Fixed operating costs incl. debt
+	$(182,500)
+	$(192,000)
+	$(202,000)
+	Cash flow before owner distributions/tax
+	$12,500
+	$54,000
+	$90,000
+	Average monthly revenue
+	$17,083
+	$21,667
+	$25,833
+	
+
+The base case assumes a gradual membership ramp during Year 1, continued public rentals, team and instructor bookings, paid HitTrax upgrades, and minor vending/merchandise revenue. It excludes camps, parties, company-operated lessons, tournaments, and a family membership. The model should be replaced with a monthly spreadsheet after vendor quotes and final lease terms are obtained.
+Scenario Test
+Scenario
+	Monthly revenue
+	Expected result
+	Stress case
+	$12,500
+	Operating loss; owner reserve or cost reduction required
+	Near break-even
+	$15,850
+	Covers preliminary fixed and variable obligations
+	Base case
+	$17,100
+	Modest positive cash flow; retain earnings
+	Growth case
+	$22,000+
+	Reserve building and accelerated debt repayment
+	
+
+________________
+
+
+Financing Strategy
+Structure
+	Advantages
+	Risks / limitations
+	$50,000 conventional loan
+	Simpler request; potentially faster closing
+	Requires major cost reductions and/or more equipment financing
+	$70,000 conventional loan
+	Closer to target; clear term debt
+	Still leaves a preliminary gap; startup underwriting may require guarantees
+	SBA 7(a)-backed loan
+	May combine equipment, leasehold work, furniture, and working capital; terms may reach 10 years
+	More documentation; lender underwriting; guaranty fees and personal guarantees may apply
+	Loan plus equipment financing
+	Preserves cash and matches equipment cost to useful life
+	Creates two payments and may carry higher blended cost
+	
+
+SBA states that 7(a) proceeds may be used for machinery, equipment, furniture, fixtures, supplies, leasehold improvements, and working capital. Rates are negotiated but subject to SBA maximums. For loans between $50,001 and $250,000, the maximum variable rate is the applicable base rate plus 6.0%. The bank prime rate was 6.75% in July 2026; actual pricing at approval may differ.
+Recommended Funding Approach
+Request written quotes first, then present the lender with a single sources-and-uses schedule. If the project remains near $130,000-$135,000, the most coherent request may be either (1) a larger SBA-backed loan combined with $20,000 owner equity, or (2) a $70,000 term loan plus approximately $40,000-$45,000 of equipment financing. A $50,000 loan is viable only if used equipment and reduced initial technology materially lower total costs.
+Risks and Mitigation
+Risk
+	Mitigation
+	Membership ramp slower than planned
+	Retain $20,000 reserve; stage hiring; presell founding memberships; secure team/instructor interest
+	Equipment exceeds budget
+	Obtain three written packages; compare used, leased, and financed equipment; delay HitTrax expansion
+	Peak-hour congestion
+	14-day member booking, live capacity visibility, team blocks, no family plan until usage is understood
+	After-hours incident or access failure
+	Time-limited credentials, cameras, remote shutdown, written on-call rotation, insurer-approved rules
+	HVAC or lease repair exposure
+	Negotiate repair caps, maintenance records, delivery condition, and landlord responsibility before signing
+	Four-owner governance disagreement
+	Operating agreement covering voting, capital calls, transfer restrictions, duties, deadlock, and distributions
+	January launch delay
+	Do not commit to public opening until permitting, equipment delivery, and access testing are confirmed
+	
+
+Lender Readiness Checklist
+* Final legal name, Texas LLC formation documents, EIN, and operating agreement.
+* Ownership schedule and resumes for all four owners.
+* Personal financial statements and authorization documents requested by the lender; do not place sensitive identifiers in the public business plan.
+* Executed or lender-approved lease with final rent, NNN, free-rent period, permitted use, 24/7 access, repair obligations, and assignment language.
+* Written quotes for turf, cages, pitching machines, HitTrax, access/security, insurance, and signage.
+* City confirmation of zoning/use, occupancy, fire, accessibility, and certificate-of-occupancy requirements.
+* Monthly Year 1 cash-flow projection and annual Years 2-3 statements based on final debt terms.
+* Evidence of demand: founding-member waitlist, coach/instructor contacts, team letters of interest, or competitor booking observations.
+* Business bank statements showing owner equity deposited before or at closing, as required by the lender.
+Sources
+RE/MAX ONE, 401 Memorial Freeway Suite 351 Marketing Package, 2026 (user-provided property package).
+U.S. Census Bureau, QuickFacts: Nederland city, Texas: https://www.census.gov/quickfacts/fact/table/nederlandcitytexas/PST045225
+Prime Baseball Training, Cage Rentals: https://www.primebeaumont.com/cage-rentals
+HIT Indoor, Pricing: https://hitindoor.com/pricing/
+U.S. Small Business Administration, 7(a) Loans: https://www.sba.gov/funding-programs/loans/7a-loans
+U.S. Small Business Administration, 7(a) Terms, Conditions, and Eligibility: https://www.sba.gov/funding-programs/loans/7a-loans/terms-conditions-eligibility
+Federal Reserve Bank of St. Louis, Bank Prime Loan Rate: https://fred.stlouisfed.org/series/DPRIME
+Internal Revenue Service, LLC Election as an S Corporation: https://www.irs.gov/faqs/small-business-self-employed-other-business/entities/entities-3
+On Deck Sports, Iron Mike MP4 Hopper-Fed Pitching Machine: https://www.ondecksports.com/Iron-Mike-MP4-Pitching-Machine
+Spinball / Pro Line Balls, iPitch Smart Pitching Machine: https://www.prolineballs.com/products/ipitch-smart-pitching-machine
+Draft Status
+This working draft is suitable for planning discussions with the ownership group, vendors, broker, and prospective lenders. It should not be submitted as a final credit package until the startup budget, equipment configuration, lease, ownership resumes, and monthly projections are supported by documentation.
+Preliminary working draft  |  August 2026  |  Page
