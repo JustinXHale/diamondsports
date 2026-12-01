@@ -63,12 +63,15 @@ The owners’ involvement in local baseball suggests a shortage of convenient in
 
 ## Competitive analysis
 
-| Benchmark | Rates cited in the working draft |
+| Competitor | Offerings and pricing |
 | --- | --- |
+| [Ascenders Baseball](https://ascendersbaseball.com/), nearby Southeast Texas facility | Indoor cages, pitching machine rentals, memberships, private lessons, team training, and facility rentals. The site links to [30-minute bookings](https://app.upperhand.io/customers/1831-ascenders-baseball-llc/events/96153-30-min-cage-rental) and [60-minute bookings](https://app.upperhand.io/customers/1831-ascenders-baseball-llc/events/211604-1-hour-cage-rental). Rates and what each rental includes still need confirmation. |
 | Prime Baseball Training, Beaumont | $25 per 30 minutes or $40 per hour without a machine. $35 per 30 minutes or $55 per hour with a machine and HitTrax. |
 | HIT Indoor, Houston | $30 per 30 minutes or $60 per hour for a cage with a pitching simulator or JUGS machine listed. |
 
-Prime is a local pricing comparison. HIT Indoor provides a pricing reference for multi-sport turf. The owners’ observations about limited local availability still need support from dated booking observations or customer outreach.
+Ascenders overlaps directly with Diamond on indoor cage rentals, memberships, and team use. Its opening makes it important to reassess how much demand remains unmet. Compare weekday evening and weekend availability, machine access for baseball and fastpitch softball, and what customers pay for comparable sessions. Diamond’s working offer includes machine use where available, recurring team slots, and potential members-only after-hours access. Test which of those features matter to customers before treating them as advantages.
+
+Prime is another local pricing comparison, and HIT Indoor provides a Houston-area benchmark. The owners’ observations about limited local availability still need support from dated booking checks or customer outreach.
 
 ## Marketing and sales strategy
 
@@ -214,4 +217,5 @@ These preliminary targets assume a gradual membership ramp, public and team rent
 - [RE/MAX ONE marketing package for 401 Memorial Freeway, Suite 351](../property/401%20Memorial%20Fwy%20Ste.%20351%20Marketing%20Package.pdf)
 - [U.S. Census Bureau QuickFacts for Nederland, Texas](https://www.census.gov/quickfacts/fact/table/nederlandcitytexas/PST045225)
 - [Prime Baseball Training cage rentals](https://www.primebeaumont.com/cage-rentals) and [HIT Indoor pricing](https://hitindoor.com/pricing/)
+- [Ascenders Baseball facility, training, and memberships](https://ascendersbaseball.com/)
 - [SBA 7(a) loans](https://www.sba.gov/funding-programs/loans/7a-loans) and [7(a) terms, conditions, and eligibility](https://www.sba.gov/funding-programs/loans/7a-loans/terms-conditions-eligibility)
