@@ -1,0 +1,11 @@
+{
+  "name": "diamond-sports-owner-hub",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-hub.mjs"
+  },
+  "devDependencies": {
+    "marked": "17.0.1"
+  }
+}

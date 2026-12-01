@@ -1,12 +1,10 @@
 # Diamond Sports Training Center
 
-The [owner hub](docs/index.html) has a quick overview, milestones, a business plan summary, and budget and quote updates. To preview it locally, open that HTML file or run `python3 -m http.server 8080 --directory docs` and visit `http://localhost:8080`.
+The [owner hub](https://justinxhale.github.io/diamondsports/) has a quick overview, milestones, the full business plan, and vendor quotes. To preview it locally, open [docs/index.html](docs/index.html) or run `python3 -m http.server 8080 --directory docs` and visit `http://localhost:8080`.
 
 ## GitHub Pages
 
-The static site lives in `docs/` and needs no build step. Once the site files are pushed, open the repository’s **Settings → Pages**, select **Deploy from a branch**, then choose **main** and **/docs**.
-
-The published hub is public and includes the working budget figures.
+GitHub Pages publishes the public site from `main:/docs`. To update a quote or plan detail, edit the corresponding Markdown below. Then run `npm ci` to install the renderer and `npm run build` to refresh the site. Commit the updated Markdown and generated site files together.
 
 - [Business plan](business-plan/Diamond_Sports_Training_Center_Business_Plan_Working_Draft.md)
 - [Vendor quote tracker](vendor-quotes/Diamond_Sports_Vendor_Quote_Tracker.md)

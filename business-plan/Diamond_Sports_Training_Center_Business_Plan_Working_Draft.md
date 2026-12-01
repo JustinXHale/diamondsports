@@ -88,6 +88,8 @@ Before opening, the owners plan to confirm financing, lease terms, permitted use
 
 ## Funding request
 
+The owners prefer to contribute $20,000 in total, or $5,000 each. The opening budget uses $5,283 per month for advertised rent and triple-net charges, before utilities. The final loan request remains open until installed quotes and the cash-flow forecast establish the amount needed.
+
 | Startup use | Planning amount |
 | --- | ---: |
 | Lease deposit, first month, and setup period | $10,600 draft allowance. Lease proposal pending. |
@@ -102,6 +104,8 @@ Before opening, the owners plan to confirm financing, lease terms, permitted use
 | Startup contingency | $8,000 |
 | Opening working capital | Pending the monthly cash-flow forecast. Size the reserve from the peak projected cash shortfall. |
 | **Subtotal of draft allowances** | **$42,100** |
+
+With HitTrax deferred, the listed allowances total $30,100. That subtotal excludes pitching machines, other unpriced items, and the opening cash reserve.
 
 The opening budget assumes the existing restrooms, offices, HVAC, and core electrical systems can be used. Pitching machine quantity, configuration, and installed cost remain open. Vendor comparisons and written quotes are tracked in the [vendor and quote tracker](../vendor-quotes/Diamond_Sports_Vendor_Quote_Tracker.md). The final budget will reflect the selected package.
 

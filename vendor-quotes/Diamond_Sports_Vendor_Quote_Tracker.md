@@ -1,6 +1,6 @@
 # Diamond Sports vendor and quote tracker
 
-Use this internal working document to compare vendors and track written quotes. The business plan will carry the selected configuration and its budget amount.
+Compare vendor listings and track written quotes here. The business plan carries the selected configuration and its budget amount.
 
 ## Pitching machines
 
@@ -18,19 +18,17 @@ Request a two-machine quote for the minimum opening setup, with one machine for 
 
 | Category | Current status | Ask vendors to include |
 | --- | --- | --- |
-| Cage nets, turf, screens, and installation | Draft allowance of $9,000 | Dimensions, retraction hardware, turf coverage, freight, tax, installation, and lead time |
-| HitTrax with kiosk | Draft allowance of $12,000. Optional at launch. | Hardware, installation, subscription, training, warranty, and renewal terms |
+| Cage nets, turf, screens, and installation | Written quotes needed | Dimensions, retraction hardware, turf coverage, freight, tax, installation, and lead time |
+| HitTrax with kiosk | Optional at launch. Written quote needed. | Hardware, installation, subscription, training, warranty, and renewal terms |
 | Access, cameras, alarm, and network | Scope and quotes pending | Hardware, door work, installation, and monthly monitoring or software. Ask about reservation-linked member entry, session reminders, expiring credentials, machine shutoff integration, overstay alerts, and outage behavior. |
-| Commercial insurance | Draft allowance of $600 per month | Premium, deposit, deductible, and written coverage terms for minors, automated machines, and any unattended access |
+| Commercial insurance | Written quotes needed | Premium, deposit, deductible, and written coverage terms for minors, automated machines, and any unattended access |
 | Furniture, vending, signage, and supplies | Quotes pending | Opening quantities, tax, delivery, installation, and whether equipment is rented or purchased |
 | Electrical, HVAC, and other site work | Scope pending measured layout and equipment choice | Itemized labor and materials, permit responsibilities, and lead time |
 
 ## Written quote log
 
-No written vendor quotes have been received. Draft allowances and website listings are based on research.
-
 | Category and vendor | Quote file or link | Received and expires | Delivered and installed total | Deposit and financing terms | Status |
 | --- | --- | --- | ---: | --- | --- |
-| Add each written quote here | | | | | |
+| No written quotes recorded | — | — | — | — | Awaiting quotes |
 
 Compare like-for-like packages. Track equipment, required accessories, freight, tax, and installation separately. For financing, record the down payment, amount financed, term, monthly payment, fees, total repayment, and any collateral or guarantee. Save dated quotes before purchase and add invoices after purchase.
