@@ -51,7 +51,7 @@ function renderDocument(markdown, section) {
   // The surrounding view supplies the page title.
   const content = renderer.parse(markdown.replace(/^# .+\r?\n+/, ""));
   const contents = section === "plan"
-    ? `<nav class="contents" aria-label="Business plan contents"><h2>On this page</h2><ul>${headings.map(({ id, label }) => `<li><a href="#${id}">${escapeHtml(label)}</a></li>`).join("")}</ul></nav>`
+    ? `<details class="contents"><summary>Table of contents</summary><nav aria-label="Business plan contents"><ul>${headings.map(({ id, label }) => `<li><a href="#${id}">${escapeHtml(label)}</a></li>`).join("")}</ul></nav></details>`
     : "";
   return `${contents}<div class="document-content">\n${content}</div>`;
 }
