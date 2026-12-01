@@ -15,6 +15,33 @@ function escapeHtml(text) {
     .replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 }
 
+function renderQuoteRows(renderer, markdown) {
+  const tokens = renderer.lexer(markdown);
+  const html = [];
+  let pending = [];
+  let item;
+
+  function flush() {
+    const content = renderer.parser(pending);
+    html.push(item
+      ? `<details class="quote-row"><summary>${escapeHtml(item)}</summary><div class="quote-body">${content}</div></details>\n`
+      : content);
+    pending = [];
+  }
+
+  for (const token of tokens) {
+    if (token.type === "heading" && token.depth <= 3) {
+      flush();
+      item = token.depth === 3 ? token.text : undefined;
+      if (!item) pending.push(token);
+    } else {
+      pending.push(token);
+    }
+  }
+  flush();
+  return html.join("");
+}
+
 function renderDocument(markdown, section) {
   const headings = [];
   const usedIds = new Set();
@@ -49,7 +76,8 @@ function renderDocument(markdown, section) {
   });
 
   // The surrounding view supplies the page title.
-  const content = renderer.parse(markdown.replace(/^# .+\r?\n+/, ""));
+  const body = markdown.replace(/^# .+\r?\n+/, "");
+  const content = section === "quotes" ? renderQuoteRows(renderer, body) : renderer.parse(body);
   const contents = section === "plan"
     ? `<details class="contents"><summary>Table of contents</summary><nav aria-label="Business plan contents"><ul>${headings.map(({ id, label }) => `<li><a href="#${id}">${escapeHtml(label)}</a></li>`).join("")}</ul></nav></details>`
     : "";
